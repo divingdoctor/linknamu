@@ -23,7 +23,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={dark ? "라이트 모드로 전환" : "다크 모드로 전환"}
-      className="rounded-full border border-gray-300 px-3 py-1.5 text-sm text-gray-700 transition hover:bg-gray-100 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-800"
+      className="rounded-full border border-white/60 bg-white/40 px-3 py-1.5 text-sm text-stone-700 backdrop-blur-md transition hover:bg-white/60 dark:border-white/10 dark:bg-white/5 dark:text-stone-200 dark:hover:bg-white/10"
     >
       {dark ? "☀️ 라이트" : "🌙 다크"}
     </button>
