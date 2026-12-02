@@ -1,6 +1,6 @@
 import ThemeToggle from "@/components/ThemeToggle";
 import ProfileHeader from "@/components/ProfileHeader";
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import { profile } from "@/data/profile";
 
 export default function Home() {
@@ -15,11 +15,7 @@ export default function Home() {
         <ProfileHeader name={profile.name} bio={profile.bio} avatarUrl={profile.avatarUrl} />
 
         {/* 하단: 글래스 링크 카드 세로 배치 */}
-        <section aria-label="링크 목록" className="flex w-full flex-col gap-5">
-          {profile.links.map((link) => (
-            <LinkCard key={link.id} link={link} />
-          ))}
-        </section>
+        <LinkList links={profile.links} />
       </div>
     </main>
   );
